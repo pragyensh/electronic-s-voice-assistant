@@ -1,0 +1,354 @@
+[
+  {
+    "id": "ac-not-cooling",
+    "equipment": "AC",
+    "severity": "normal",
+    "keywords": ["ac", "air conditioner", "cooling", "not cold", "compressor", "filter", "gas", "एसी", "कूलिंग", "ठंडा"],
+    "en": {
+      "title": "AC is running but not cooling",
+      "answer": "The most common causes are a dirty filter, wrong mode or temperature setting, blocked outdoor unit airflow, or low refrigerant.",
+      "steps": [
+        "Set the AC to Cool mode and keep the temperature around 22 to 24 degrees.",
+        "Clean the indoor filter and make sure the outdoor unit has clear airflow.",
+        "Let it run for 10 minutes and check whether the copper pipe near the outdoor unit becomes cold."
+      ],
+      "safety": "If there is ice on the coil, burning smell, or no cooling even after cleaning, switch it off and book a technician."
+    },
+    "hi": {
+      "title": "AC chal raha hai lekin cooling nahi kar raha",
+      "answer": "Aksar reason dirty filter, galat mode, outdoor unit ka blocked airflow, ya low gas hota hai.",
+      "steps": [
+        "AC ko Cool mode par rakhein aur temperature 22 se 24 degree ke beech set karein.",
+        "Indoor filter clean karein aur outdoor unit ke aas-paas airflow clear rakhein.",
+        "10 minute chalakar dekhein ki outdoor unit ke paas copper pipe thanda ho raha hai ya nahi."
+      ],
+      "safety": "Agar coil par ice hai, burning smell hai, ya cleaning ke baad bhi cooling nahi hai, AC band karke technician bulayein."
+    },
+    "sources": ["Common split AC troubleshooting guidance"]
+  },
+  {
+    "id": "ac-water-leak",
+    "equipment": "AC",
+    "severity": "normal",
+    "keywords": ["ac", "water", "leak", "drain", "indoor unit", "paani", "leakage", "tapak", "एसी", "पानी"],
+    "en": {
+      "title": "Water is leaking from indoor AC unit",
+      "answer": "This usually happens when the drain pipe is clogged, the indoor unit is tilted incorrectly, or the filter/coil is very dirty.",
+      "steps": [
+        "Switch off the AC and check whether the drain pipe outlet is blocked.",
+        "Clean the filter and remove visible dust from the indoor unit front.",
+        "Check whether water flows from the drain pipe after running the AC again."
+      ],
+      "safety": "Do not open electrical covers while water is leaking. If water is near wiring, keep the AC off."
+    },
+    "hi": {
+      "title": "AC indoor unit se paani leak ho raha hai",
+      "answer": "Yeh aksar drain pipe clog, indoor unit tilt, ya bahut dirty filter/coil ki wajah se hota hai.",
+      "steps": [
+        "AC band karke drain pipe outlet block to nahi hai yeh check karein.",
+        "Filter clean karein aur indoor unit ke front se visible dust hataayein.",
+        "AC dobara chalakar dekhein drain pipe se paani bahar aa raha hai ya nahi."
+      ],
+      "safety": "Paani leak hote waqt electrical cover na kholein. Wiring ke paas paani ho to AC band rakhein."
+    },
+    "sources": ["Common split AC drain troubleshooting guidance"]
+  },
+  {
+    "id": "ac-remote-not-working",
+    "equipment": "AC",
+    "severity": "low",
+    "keywords": ["remote", "display", "battery", "sensor", "ac remote", "रिमोट", "बैटरी"],
+    "en": {
+      "title": "AC remote is not working",
+      "answer": "The usual causes are weak batteries, blocked remote sensor, child lock, or a remote that needs reset.",
+      "steps": [
+        "Replace both batteries and check that the polarity is correct.",
+        "Point the remote directly at the indoor unit sensor from less than 5 meters.",
+        "Remove the batteries for one minute, reinsert them, and try Power and Mode."
+      ],
+      "safety": "If the indoor unit works from its manual button but not the remote, the remote may need replacement."
+    },
+    "hi": {
+      "title": "AC remote kaam nahi kar raha",
+      "answer": "Common reason weak batteries, sensor block, child lock, ya remote reset ki zarurat hoti hai.",
+      "steps": [
+        "Dono batteries replace karein aur polarity sahi rakhein.",
+        "Remote ko 5 meter se kam distance par indoor unit sensor ki taraf point karein.",
+        "Battery ek minute ke liye nikaal kar dobara lagaayein, phir Power aur Mode try karein."
+      ],
+      "safety": "Agar indoor unit manual button se chal raha hai par remote se nahi, remote replace karna pad sakta hai."
+    },
+    "sources": ["Common AC remote troubleshooting guidance"]
+  },
+  {
+    "id": "washer-not-draining",
+    "equipment": "Washing Machine",
+    "severity": "normal",
+    "keywords": ["washing machine", "washer", "drain", "water stuck", "pump", "filter", "paani", "drain nahi", "वॉशिंग"],
+    "en": {
+      "title": "Washing machine is not draining",
+      "answer": "Drain issues are commonly caused by a blocked drain filter, kinked outlet hose, or an overloaded cycle.",
+      "steps": [
+        "Pause the machine and remove extra clothes if the drum is overloaded.",
+        "Check that the drain hose is not bent or pushed too deep into the drain.",
+        "Clean the drain filter if your model has an accessible front filter."
+      ],
+      "safety": "Unplug the machine before opening the drain filter because water may come out suddenly."
+    },
+    "hi": {
+      "title": "Washing machine paani drain nahi kar rahi",
+      "answer": "Drain problem aksar blocked drain filter, bent outlet hose, ya overloaded cycle ki wajah se hoti hai.",
+      "steps": [
+        "Machine pause karein aur drum over-loaded ho to extra kapde nikaalein.",
+        "Drain hose bent nahi hai aur drain ke andar bahut deep nahi gaya hai yeh check karein.",
+        "Agar model mein front drain filter hai to use clean karein."
+      ],
+      "safety": "Drain filter kholne se pehle machine unplug karein kyunki paani achanak bahar aa sakta hai."
+    },
+    "sources": ["Common washing machine drain troubleshooting guidance"]
+  },
+  {
+    "id": "washer-vibration",
+    "equipment": "Washing Machine",
+    "severity": "low",
+    "keywords": ["washing machine", "vibration", "shaking", "noise", "unbalanced", "spin", "hil", "awaaz", "वाइब्रेशन"],
+    "en": {
+      "title": "Washing machine vibrates heavily during spin",
+      "answer": "Heavy vibration is usually caused by uneven flooring, unbalanced clothes, transport bolts, or incorrect leveling.",
+      "steps": [
+        "Pause the spin cycle and spread clothes evenly inside the drum.",
+        "Check that the machine is level and all four feet touch the floor.",
+        "If the machine is new, confirm that transport bolts were removed."
+      ],
+      "safety": "Do not hold or move the machine while it is spinning. Stop the cycle first."
+    },
+    "hi": {
+      "title": "Washing machine spin mein bahut hil rahi hai",
+      "answer": "Heavy vibration aksar uneven floor, unbalanced clothes, transport bolts, ya leveling issue se hoti hai.",
+      "steps": [
+        "Spin pause karke drum ke andar kapde evenly spread karein.",
+        "Machine level hai aur chaaron feet floor ko touch kar rahe hain yeh check karein.",
+        "Machine new hai to confirm karein ki transport bolts remove hue hain."
+      ],
+      "safety": "Spin ke waqt machine ko pakdein ya move na karein. Pehle cycle stop karein."
+    },
+    "sources": ["Common washing machine vibration troubleshooting guidance"]
+  },
+  {
+    "id": "washer-door-locked",
+    "equipment": "Washing Machine",
+    "severity": "normal",
+    "keywords": ["door locked", "washing machine", "lock", "front load", "error", "darwaza", "lock", "दरवाजा"],
+    "en": {
+      "title": "Washing machine door is locked",
+      "answer": "Front-load doors stay locked when water is inside, the cycle is active, or the safety lock has not released yet.",
+      "steps": [
+        "Wait two to three minutes after the cycle ends.",
+        "Run Drain or Spin if water is visible inside the drum.",
+        "Switch off power for five minutes, then try opening the door gently."
+      ],
+      "safety": "Do not force the handle. If water remains inside, forcing the door can damage the lock and flood the floor."
+    },
+    "hi": {
+      "title": "Washing machine ka door lock hai",
+      "answer": "Front-load door tab locked rehta hai jab drum mein paani ho, cycle active ho, ya safety lock release na hua ho.",
+      "steps": [
+        "Cycle end hone ke baad do se teen minute wait karein.",
+        "Drum mein paani dikh raha ho to Drain ya Spin run karein.",
+        "Power five minutes ke liye off karein, phir door gently open try karein."
+      ],
+      "safety": "Handle force na karein. Drum mein paani ho to door force karne se lock damage aur floor flooding ho sakti hai."
+    },
+    "sources": ["Common front-load washer troubleshooting guidance"]
+  },
+  {
+    "id": "fridge-not-cooling",
+    "equipment": "Refrigerator",
+    "severity": "normal",
+    "keywords": ["fridge", "refrigerator", "cooling", "not cold", "freezer", "compressor", "फ्रिज", "ठंडा"],
+    "en": {
+      "title": "Refrigerator is not cooling properly",
+      "answer": "Cooling can drop if the door seal leaks, vents are blocked, temperature is set too high, or condenser coils are dusty.",
+      "steps": [
+        "Set fridge temperature to medium-cold and avoid frequent door opening for two hours.",
+        "Move food away from internal air vents.",
+        "Check the door gasket by closing the door on a paper strip; it should grip lightly."
+      ],
+      "safety": "If the compressor is very hot, clicking repeatedly, or not starting, call a technician."
+    },
+    "hi": {
+      "title": "Fridge theek se cooling nahi kar raha",
+      "answer": "Cooling kam ho sakti hai agar door seal leak ho, vents block ho, temperature high set ho, ya condenser coils dusty ho.",
+      "steps": [
+        "Fridge temperature medium-cold par set karein aur do ghante tak door baar-baar na kholein.",
+        "Food items ko internal air vents se door rakhein.",
+        "Door gasket check karein: paper strip door mein close karne par halka grip hona chahiye."
+      ],
+      "safety": "Compressor bahut hot ho, baar-baar click kare, ya start na ho to technician ko call karein."
+    },
+    "sources": ["Common refrigerator cooling troubleshooting guidance"]
+  },
+  {
+    "id": "fridge-ice-build-up",
+    "equipment": "Refrigerator",
+    "severity": "normal",
+    "keywords": ["fridge", "ice", "frost", "freezer", "defrost", "door seal", "baraf", "फ्रिज", "बर्फ"],
+    "en": {
+      "title": "Too much ice or frost in freezer",
+      "answer": "Excess frost usually means warm air is entering, the door is not closing fully, or the defrost path is blocked.",
+      "steps": [
+        "Check that packets are not blocking the freezer door.",
+        "Inspect the rubber gasket for gaps, cracks, or food crumbs.",
+        "Defrost the freezer fully if ice is blocking vents."
+      ],
+      "safety": "Do not chip ice with a knife or sharp tool because it can puncture the cooling line."
+    },
+    "hi": {
+      "title": "Freezer mein bahut zyada baraf jam rahi hai",
+      "answer": "Excess frost ka matlab hota hai warm air enter kar rahi hai, door fully close nahi ho raha, ya defrost path block hai.",
+      "steps": [
+        "Check karein packets freezer door ko block to nahi kar rahe.",
+        "Rubber gasket mein gap, crack, ya food crumbs inspect karein.",
+        "Vents block ho rahe hain to freezer ko fully defrost karein."
+      ],
+      "safety": "Knife ya sharp tool se ice na todo, cooling line puncture ho sakti hai."
+    },
+    "sources": ["Common frost-free refrigerator troubleshooting guidance"]
+  },
+  {
+    "id": "fridge-noise",
+    "equipment": "Refrigerator",
+    "severity": "low",
+    "keywords": ["fridge", "noise", "humming", "rattling", "fan", "awaaz", "humming", "फ्रिज"],
+    "en": {
+      "title": "Refrigerator is making loud noise",
+      "answer": "Some humming is normal, but loud rattling can come from uneven placement, items touching the back wall, or a fan obstruction.",
+      "steps": [
+        "Move the fridge slightly away from the wall.",
+        "Check that bottles, trays, or utensils are not vibrating inside.",
+        "Make sure the fridge is level and stable on the floor."
+      ],
+      "safety": "If the sound is grinding, sparking, or paired with burning smell, switch off the fridge and call service."
+    },
+    "hi": {
+      "title": "Fridge se loud noise aa rahi hai",
+      "answer": "Thodi humming normal hai, lekin loud rattling uneven placement, back wall touch, ya fan obstruction se ho sakti hai.",
+      "steps": [
+        "Fridge ko wall se thoda door karein.",
+        "Andar bottles, trays, ya utensils vibrate to nahi kar rahe yeh check karein.",
+        "Fridge floor par level aur stable hai yeh confirm karein."
+      ],
+      "safety": "Grinding sound, spark, ya burning smell ho to fridge switch off karke service call karein."
+    },
+    "sources": ["Common refrigerator noise troubleshooting guidance"]
+  },
+  {
+    "id": "geyser-no-hot-water",
+    "equipment": "Geyser",
+    "severity": "normal",
+    "keywords": ["geyser", "water heater", "hot water", "heating", "thermostat", "गैजर", "गरम पानी"],
+    "en": {
+      "title": "Geyser is not heating water",
+      "answer": "No hot water can be due to power supply, thermostat setting, heating element failure, or insufficient heating time.",
+      "steps": [
+        "Check that the power switch and indicator are on.",
+        "Wait 20 to 30 minutes if the tank was fully cold.",
+        "Confirm the thermostat is not set too low if your model has an external knob."
+      ],
+      "safety": "Do not open the geyser cover yourself. Water heaters carry shock and pressure risk."
+    },
+    "hi": {
+      "title": "Geyser garam paani nahi de raha",
+      "answer": "Hot water na aana power supply, thermostat setting, heating element failure, ya kam heating time ki wajah se ho sakta hai.",
+      "steps": [
+        "Power switch aur indicator on hai yeh check karein.",
+        "Tank fully cold tha to 20 se 30 minute wait karein.",
+        "External knob hai to thermostat bahut low set nahi hai yeh confirm karein."
+      ],
+      "safety": "Geyser cover khud na kholein. Water heater mein shock aur pressure risk hota hai."
+    },
+    "sources": ["Common storage water heater troubleshooting guidance"]
+  },
+  {
+    "id": "geyser-mcb-trip",
+    "equipment": "Geyser",
+    "severity": "urgent",
+    "keywords": ["geyser", "mcb", "trip", "shock", "short circuit", "earth leakage", "गैजर", "एमसीबी"],
+    "en": {
+      "title": "Geyser trips the MCB",
+      "answer": "Repeated MCB tripping can indicate earth leakage, a short circuit, or a faulty heating element.",
+      "steps": [
+        "Keep the geyser switched off.",
+        "Check whether other appliances on the same circuit are also causing trips.",
+        "Book a qualified electrician or service technician for insulation and element testing."
+      ],
+      "safety": "Do not reset the MCB repeatedly. This is a safety issue and needs professional inspection."
+    },
+    "hi": {
+      "title": "Geyser on karte hi MCB trip ho jaata hai",
+      "answer": "Baar-baar MCB trip hona earth leakage, short circuit, ya faulty heating element ka signal ho sakta hai.",
+      "steps": [
+        "Geyser ko switched off rakhein.",
+        "Same circuit par dusre appliances bhi trip kar rahe hain ya nahi check karein.",
+        "Insulation aur element testing ke liye qualified electrician ya service technician book karein."
+      ],
+      "safety": "MCB ko baar-baar reset na karein. Yeh safety issue hai aur professional inspection chahiye."
+    },
+    "sources": ["Common water heater electrical safety guidance"]
+  },
+  {
+    "id": "microwave-not-heating",
+    "equipment": "Microwave",
+    "severity": "normal",
+    "keywords": ["microwave", "not heating", "timer", "magnetron", "door", "माइक्रोवेव", "गरम"],
+    "en": {
+      "title": "Microwave runs but does not heat",
+      "answer": "If the light and turntable work but food stays cold, the issue may be power level, door latch, or an internal high-voltage part.",
+      "steps": [
+        "Check that power level is not set to low or defrost.",
+        "Try heating a cup of water for 30 seconds.",
+        "Make sure the door closes firmly and no food is stuck near the latch."
+      ],
+      "safety": "Do not open a microwave cabinet. High-voltage parts can remain dangerous even after unplugging."
+    },
+    "hi": {
+      "title": "Microwave chal raha hai par food garam nahi ho raha",
+      "answer": "Light aur turntable chal rahe hain lekin food cold hai to power level, door latch, ya internal high-voltage part issue ho sakta hai.",
+      "steps": [
+        "Power level low ya defrost par set to nahi hai yeh check karein.",
+        "Ek cup paani 30 seconds ke liye heat karke test karein.",
+        "Door firmly close ho raha hai aur latch ke paas food stuck nahi hai yeh check karein."
+      ],
+      "safety": "Microwave cabinet na kholein. Unplug ke baad bhi high-voltage parts dangerous ho sakte hain."
+    },
+    "sources": ["Common microwave troubleshooting and safety guidance"]
+  },
+  {
+    "id": "appliance-no-power",
+    "equipment": "General",
+    "severity": "normal",
+    "keywords": ["no power", "plug", "socket", "mcb", "fuse", "switch", "current", "bijli", "power nahi", "पावर"],
+    "en": {
+      "title": "Appliance has no power",
+      "answer": "No power usually comes from a loose plug, bad socket, tripped MCB, damaged cord, or appliance fuse.",
+      "steps": [
+        "Try another known-working socket.",
+        "Check the plug, cord, and switch for visible damage.",
+        "Check whether the MCB for that room has tripped."
+      ],
+      "safety": "If the cord is cut, plug is burnt, or socket sparks, do not use the appliance until repaired."
+    },
+    "hi": {
+      "title": "Appliance mein power nahi aa rahi",
+      "answer": "No power ka common reason loose plug, bad socket, tripped MCB, damaged cord, ya appliance fuse hota hai.",
+      "steps": [
+        "Dusre working socket mein plug karke test karein.",
+        "Plug, cord, aur switch par visible damage check karein.",
+        "Room ka MCB trip to nahi hai yeh check karein."
+      ],
+      "safety": "Cord cut ho, plug burnt ho, ya socket spark kare to repair tak appliance use na karein."
+    },
+    "sources": ["Common electrical appliance troubleshooting guidance"]
+  }
+]
+

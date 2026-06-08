@@ -1,0 +1,22 @@
+{
+  "name": "electrocare-voice-support-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Customer support voice bot prototype for electrical equipment troubleshooting in English and Hindi.",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm --workspace apps/api run dev",
+    "dev:web": "npm --workspace apps/web run dev",
+    "start": "npm --workspace apps/api run start",
+    "check": "npm --workspace apps/api run check && npm --workspace apps/web run check"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
